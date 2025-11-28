@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Application Form</title>
+<link rel="stylesheet" href="form.css">
+</head>
+<body>
+<div class="container">
+<h1>Application / Registration Form</h1>
+<form action="submit.php" method="POST" id="appForm">
+
+
+<label>Full Name</label>
+<input type="text" name="name" id="name">
+
+
+<label>Email</label>
+<input type="email" name="email" id="email">
+
+
+<label>Phone Number</label>
+<input type="text" name="phone" id="phone">
+
+
+<label>Date of Birth</label>
+<input type="date" name="dob" id="dob">
+
+
+<label>Address</label>
+<textarea name="address" id="address" rows="3"></textarea>
+
+
+<label>Education</label>
+<input type="text" name="education" id="education">
+
+
+<label>Skills</label>
+<input type="text" name="skills" id="skills">
+
+
+<label>Short Statement</label>
+<textarea name="statement" id="statement" rows="3"></textarea>
+
+
+<button type="submit">Submit</button>
+</form>
+</div>
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
